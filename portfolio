@@ -1,0 +1,30 @@
+
+       </div>
+  </div>
+   <div class="box5box">
+       <div class="box-content">
+            <h2>Beauty</h2> 
+    <div class="box-image" style="background-image: url('health.jpg');"></div>
+    <p>see more</p>
+       </div>
+    </div>
+     <div class="box6 box">
+         <div class="box-content">
+            <h2>Makup</h2> 
+    <div class="box-image" style="background-image: url('health.jpg');"></div>
+    <p>see more</p>
+     </div>
+      <div class="box7 box">
+           <div class="box-content">
+            <h2>Electronics</h2> 
+    <div class="box-image" style="background-image: url('health.jpg');"></div>
+    <p>see more</p>
+      </div>
+       <div class="box8 box"> 
+           <div class="box-content">
+            <h2>Gadgets</h2> 
+    <div class="box-image" style="background-image: url('health.jpg');"></div>
+    <p>see more</p>
+
+       </div>
+  </div>
